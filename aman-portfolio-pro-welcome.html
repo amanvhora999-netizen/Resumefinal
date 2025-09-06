@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aman Vhora — Professional Portfolio</title>
+  <meta name="description" content="Professional portfolio of Aman Rajjakbhai Vhora — Mechanical/Production Engineer." />
+  <style>
+    :root{
+      --brand:#0f172a; /* slate-900 */
+      --brand-2:#1e293b; /* slate-800 */
+      --ink:#0b1220;     /* deep text */
+      --text:#0f172a;
+      --muted:#475569;
+      --bg:#f8fafc;      /* slate-50 */
+      --card:#ffffff;
+      --line:#e2e8f0;
+      --accent:#2563eb;  /* single brand colour (blue-600) */
+      --accent-weak:#eff6ff;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(2,8,23,.06);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color:var(--text);
+      background:
+        radial-gradient(800px 500px at 10% -10%, var(--accent-weak), transparent 60%),
+        radial-gradient(800px 500px at 110% 10%, var(--accent-weak), transparent 60%),
+        var(--bg);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+    }
+    .container{max-width:1040px;margin:0 auto;padding:0 20px}
+    header{
+      position:sticky;top:0;z-index:10;
+      backdrop-filter:saturate(1.2) blur(10px);
+      background:rgba(248,250,252,.7);
+      border-bottom:1px solid var(--line);
+    }
+    nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{font-weight:800;letter-spacing:.5px;color:var(--brand)}
+    .navlinks a{margin:0 10px;color:var(--muted);text-decoration:none}
+    .navlinks a:hover{color:var(--accent)}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:600}
+    .btn.primary{background:var(--accent);color:#fff;box-shadow:var(--shadow)}
+    .btn.ghost{border:1px solid var(--line);color:var(--text);background:#fff}
+    .hero{padding:60px 0}
+    .grid{display:grid;gap:28px}
+    @media(min-width:920px){.grid-2{grid-template-columns:1.2fr .8fr} .grid-3{grid-template-columns:repeat(3,1fr)}}
+    h1{font-size:44px;line-height:1.15;margin:6px 0 8px;color:var(--brand)}
+    h2{font-size:28px;margin:0 0 10px;color:var(--brand)}
+    h3{font-size:18px;margin:0 0 6px;color:var(--brand-2)}
+    p.lead{font-size:18px;color:var(--muted)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card .pad{padding:22px}
+    .section{padding:34px 0}
+    .muted{color:var(--muted)}
+    .header-chip{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);color:var(--accent);padding:8px 12px;border-radius:999px;font-weight:600}
+    footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0;color:var(--muted)}
+    a.link{color:var(--accent);text-decoration:none}
+    a.link:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">AV</div>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="btn primary" href="#contact">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container grid grid-2">
+        <div>
+          <div class="header-chip">Mechanical / Production Engineer</div>
+          <p class="muted">👋 Welcome to my professional portfolio</p>
+          <h1>Aman Rajjakbhai Vhora</h1>
+          <p class="lead">Engineer with a solid academic foundation in Mechanical and Automobile Engineering and practical experience spanning service, quality, and production. I focus on precision, dependable processes, and the smart use of data to improve manufacturing outcomes.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+            <a class="btn primary" href="mailto:amanvhora99@gmail.com">Contact</a>
+            <a class="btn ghost" href="#resume">Download CV</a>
+          </div>
+          <p class="muted" style="margin-top:12px">Nadiad, Gujarat, India · <a class="link" href="mailto:amanvhora99@gmail.com">amanvhora99@gmail.com</a> · <a class="link" href="tel:+917573969664">+91 75739 69664</a></p>
+        </div>
+        <div>
+          <div class="card"><div class="pad">
+            <h3>Professional Focus</h3>
+            <p>I enjoy translating shop-floor realities into clean processes. My recent work involves supporting CNC and conventional operations with correct parameters and tooling, stabilising lines through root-cause analysis, and assisting in new product introduction with a focus on reliability and safety.</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="card"><div class="pad">
+          <h2>About Me</h2>
+          <p>I am a detail‑oriented engineer who learns fastest by building and improving things in real environments. Starting in automobile service, I developed a strong diagnostic mindset that later helped me in quality inspection and production. Across these roles I have become comfortable with inspection standards, machining parameters, and documentation discipline, while working closely with cross‑functional teams to deliver on time and with consistency.</p>
+          <p>In parallel, I continue to strengthen my software and analytical toolkit. I work with SolidWorks and AutoCAD for design and documentation, and I use analysis tools such as ANSYS and MATLAB to reason about tolerances, performance, and process windows. I follow GD&amp;T clearly, rely on CMM readings for confirmation, and apply lean and ISO‑aligned practices to reduce rework and variability. Communication and collaboration matter to me: I prefer simple explanations, pragmatic decisions, and measurable outcomes.</p>
+          <p>My long‑term interest is in using engineering fundamentals together with data‑driven methods to make production smarter and more sustainable. I particularly enjoy problems where a small change in process design, filling strategy, or measurement method leads to a visible improvement in throughput or quality.</p>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container grid grid-2">
+        <div class="card"><div class="pad">
+          <h2>Experience</h2>
+          <h3>Production Engineer — Vikas Industries Pvt. Ltd. (Jul 2025 – Present)</h3>
+          <p>In my current role I support both CNC and conventional machines by setting the right parameters and ensuring tooling is prepared for the required tolerance. I work closely with operators and quality teams to stabilise recurring issues through root‑cause analysis and corrective actions. I am also involved in trials during new product introduction, focusing on a clean ramp‑up and dependable documentation so that processes stay repeatable shift after shift.</p>
+
+          <h3>Junior Production Engineer — Vikas Industries Pvt. Ltd. (Dec 2020 – May 2022)</h3>
+          <p>I contributed to production line setup and day‑to‑day optimisation for automotive components. Monitoring process parameters and responding quickly to deviations helped me understand how throughput, quality, and tool health are linked. I collaborated with QA to align checks with drawings and to keep non‑conformities contained and traceable.</p>
+
+          <h3>Quality Inspector — Hardatt Motors (Honda ASC) (Nov 2019 – Nov 2020)</h3>
+          <p>My quality experience came from the field: I performed post‑service inspections against manufacturer standards and verified safety‑critical systems. The work sharpened my attention to detail and reinforced the value of clear, complete reports that technicians can act on.</p>
+
+          <h3>Service Technician — Progressive Cars Pvt. Ltd. (Aug 2018 – Oct 2019)</h3>
+          <p>I began in service, learning systematic diagnostics with OBD‑II and manual methods. The environment taught me discipline, safety, and respect for process—habits I carry into every role.</p>
+        </div></div>
+
+        <div class="card"><div class="pad">
+          <h2>Skills</h2>
+          <p>My technical toolkit includes SolidWorks and AutoCAD for design and documentation, ANSYS and MATLAB for analysis, and practical exposure to CNC and CMM in production contexts. I am comfortable reading drawings with GD&amp;T and aligning measurement to intent. I apply lean thinking and ISO 9001 fundamentals to keep processes simple, verifiable, and teachable. On the soft‑skills side, I rely on clear communication, time management, and steady collaboration to move work forward without drama.</p>
+          <h2 style="margin-top:22px">Education</h2>
+          <p>I earned my Bachelor’s degree in Mechanical Engineering from Gujarat Technological University (Dr. Jivraj Mehta Institute of Technology, 8.44 CGPA) and a Diploma in Automobile Engineering (R.H. Patel Institute of Technology, 8.80 CGPA). This combination gave me broad mechanical fundamentals and an early start with real workshop practice.</p>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="card"><div class="pad">
+          <h2>Projects</h2>
+          <p><strong>Hydrostatic Test Optimisation for Pressure Vessels (Jan 2025 – Apr 2025).</strong> I investigated pressure imbalance during testing and redesigned the filling and venting approach. By introducing appropriate sensing and a guided procedure, the test flow became smoother and false‑fail signals were eliminated, leading to faster and more reliable results.</p>
+          <p><strong>Solar‑Powered Agricultural Pumping System (Jan 2024 – May 2024).</strong> I integrated high‑efficiency panels with a submersible pump to deliver dependable irrigation while reducing operating costs. The work focused on matching energy supply to demand and keeping the setup easy to maintain.</p>
+          <p><strong>V‑Shaped Solar Panel Layout (Sep 2023 – Dec 2023).</strong> I explored how geometry influences output and found that a simple V‑layout improved energy capture compared with a flat arrangement. The project combined modelling, practical constraints, and iteration to achieve a measurable efficiency gain.</p>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="card"><div class="pad">
+          <h2>Resume</h2>
+          <p>You can keep a public PDF in your repository and link it here. When hosted on GitHub Pages, place <code>resume.pdf</code> in the same repository and point this button to it.</p>
+          <p><a class="btn ghost" href="#" onclick="alert('Replace with your real resume link, e.g., resume.pdf or Google Drive');return false;">Open CV</a></p>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card"><div class="pad">
+          <h2>Contact</h2>
+          <p>If you would like to discuss a role or a project, feel free to reach out. I am happy to share further details or references on request.</p>
+          <p><a class="link" href="mailto:amanvhora99@gmail.com">amanvhora99@gmail.com</a> · <a class="link" href="tel:+917573969664">+91 75739 69664</a></p>
+        </div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="y"></span> Aman Rajjakbhai Vhora</div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
